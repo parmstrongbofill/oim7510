@@ -170,8 +170,15 @@ def _(duckdb, mo):
         """)
 
     database = _file
+
+
+    def ask(sql):
+        with duckdb.connect(database, read_only=True) as _con:
+            return _con.sql(sql).pl()
+
+
     database.name
-    return (database,)
+    return ask, database
 
 
 @app.cell(hide_code=True)
@@ -180,15 +187,6 @@ def _(mo):
     **Every other cell asks through `ask`.** It opens the file only to read, runs one query, hands back the result as a table, and closes the file again. Nothing keeps the database open, so you can rebuild it at any time. Your database project's notebooks use the same function.
     """)
     return
-
-
-@app.cell
-def _(database, duckdb):
-    def ask(sql):
-        with duckdb.connect(database, read_only=True) as _con:
-            return _con.sql(sql).pl()
-
-    return (ask,)
 
 
 @app.cell
@@ -492,11 +490,43 @@ def _(ask):
     return
 
 
+@app.cell
+def _(ask):
+    ask("""
+        SELECT sum(towns_in_county) AS sum_of_counts,
+               (SELECT count(*) FROM towns) AS rows_in_towns
+        FROM (
+            SELECT county, count(*) AS towns_in_county
+            FROM towns
+            GROUP BY county
+        )
+    """)
+    return
+
+
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
     Every town belongs to exactly one county, so GROUP BY county puts each of the 351 rows into exactly one group. Adding up the per-county counts just adds up those same 351 rows once each — so the sum has to equal count(*) on the whole towns table.
     """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("""
+        SELECT county,
+               sum(population) AS total_population,
+               sum(CASE WHEN average_single_family_bill_dollars > 10000 THEN population ELSE 0 END) * 1.0 / sum(population) AS share_high_bill
+        FROM towns
+        GROUP BY county
+    """)
+    return
+
+
+@app.cell
+def _(ask):
+    ask("SELECT sum(population) AS total FROM towns")
     return
 
 
@@ -523,24 +553,6 @@ def _(mo):
 
     Full reference: [SQL §28](https://oim7510.github.io/handbooks/sql/04-building-and-loading/#28-views)
     """)
-    return
-
-
-@app.cell
-def _(ask):
-    ask("""
-        SELECT county,
-               sum(population) AS total_population,
-               sum(CASE WHEN average_single_family_bill_dollars > 10000 THEN population ELSE 0 END) * 1.0 / sum(population) AS share_high_bill
-        FROM towns
-        GROUP BY county
-    """)
-    return
-
-
-@app.cell
-def _(ask):
-    ask("SELECT sum(population) AS total FROM towns")
     return
 
 
