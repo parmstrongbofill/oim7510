@@ -1,0 +1,382 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.0",
+    "script_metadata_hash": "b311fd0b03ba63c807420bf23620be92"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "5a6dd809a3c9ceffe94e4e42c9f752cf",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "ecf18fabe298e237bca6d004a3baf6d8",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "00f1d657fe2fe7d3af9f7e161a75c44a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "051fd31cca55018ecce5195beae50567",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "c556d7943b9d48efaff1a0c9b73c80e8",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "a7ccc075e7eeef6e5fa02575be642ad5",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "6fc0f404809e91846acd2128c5246458",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "ba884343fb2e7e60ea561cb56411dc63",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "aaecfacd5e3997b9b52037593eb5fd2f",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "ad4a4d707bb0f07326fb8dd57b8625c8",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "062ec2720dd693a7ce3622c423726e45",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "1a0f46cedf7f36017933807a2ac1bfee",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "fecf972d25163f703524aecf9bf75466",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "b7fe1facddc7c80224ed5c109619a9a6",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": "2e7b598d55282101a328aa4a26ccf641",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": "e51ffd32ea698460cebff303e19cbb62",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "2f196f3e2d4eb88552c13d0370438ab0",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": "5fe18168acd6a2ab33b88d84994abdb8",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Vxnm",
+      "code_hash": "1bc83f827f3ed99206539f49844758a7",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "DnEU",
+      "code_hash": "2f99137f2b2d0109f233ad18cbdb6d95",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='DnEU-0' random-id='220933dd-3584-d477-93a7-0c070903bf61'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;name&#92;&quot;:&#92;&quot;Boston&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Suffolk&#92;&quot;,&#92;&quot;population&#92;&quot;:673458,&#92;&quot;county_population&#92;&quot;:793144},{&#92;&quot;name&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;population&#92;&quot;:211286,&#92;&quot;county_population&#92;&quot;:881248},{&#92;&quot;name&#92;&quot;:&#92;&quot;Springfield&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Hampden&#92;&quot;,&#92;&quot;population&#92;&quot;:154888,&#92;&quot;county_population&#92;&quot;:464151},{&#92;&quot;name&#92;&quot;:&#92;&quot;Cambridge&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:121186,&#92;&quot;county_population&#92;&quot;:1668956},{&#92;&quot;name&#92;&quot;:&#92;&quot;Lowell&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:120418,&#92;&quot;county_population&#92;&quot;:1668956},{&#92;&quot;name&#92;&quot;:&#92;&quot;Brockton&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Plymouth&#92;&quot;,&#92;&quot;population&#92;&quot;:105788,&#92;&quot;county_population&#92;&quot;:542090},{&#92;&quot;name&#92;&quot;:&#92;&quot;Lynn&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;population&#92;&quot;:103489,&#92;&quot;county_population&#92;&quot;:823938},{&#92;&quot;name&#92;&quot;:&#92;&quot;Quincy&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;population&#92;&quot;:103434,&#92;&quot;county_population&#92;&quot;:740754},{&#92;&quot;name&#92;&quot;:&#92;&quot;New Bedford&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Bristol&#92;&quot;,&#92;&quot;population&#92;&quot;:101318,&#92;&quot;county_population&#92;&quot;:588593},{&#92;&quot;name&#92;&quot;:&#92;&quot;Fall River&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Bristol&#92;&quot;,&#92;&quot;population&#92;&quot;:94689,&#92;&quot;county_population&#92;&quot;:588593}&#93;&quot;' data-total-rows='351' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;name&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;county&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;population&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;,&#91;&quot;county_population&quot;,&#91;&quot;integer&quot;,&quot;i64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RuYb",
+      "code_hash": "f2226af0a99d8d8b7ee4657a4023271b",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "cfxr",
+      "code_hash": "d746d277c54009a9a6d001053665e5fb",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ulZA",
+      "code_hash": "07abec9c33d499fe7c91699eb76dac8b",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ecfG",
+      "code_hash": "7aa94a0363f31891da7afb3a998a17bf",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Pvdt",
+      "code_hash": "0d51f159eb971c7fdbab2bcab4ff9898",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ZBYS",
+      "code_hash": "7c2b5b41c2eb6f8785fafb3f21f0415f",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "aLJB",
+      "code_hash": "c612949c7c249c4e563d99044fdf9684",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nHfw",
+      "code_hash": "744035161ab741a2ef96168e8f0fca03",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "xXTn",
+      "code_hash": "570b103d8da3bb03be752425184e980a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "AjVT",
+      "code_hash": "ead45d452c6069c897ff784b1f0d6d45",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "pHFh",
+      "code_hash": "83332e51d03f3013eaeada3e352812c5",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "NCOB",
+      "code_hash": "c19dba22bdff8bdbf7280671bcca841b",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "aqbW",
+      "code_hash": "05695bf41302f98169654167922058c7",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TRpd",
+      "code_hash": "a804cab6238aec3a3c4e08a1ce929af2",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TXez",
+      "code_hash": "510f41844e882130c6a9373eab823d17",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "dNNg",
+      "code_hash": "9f810ab059d1ab2b075e8fa20f49edae",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "yCnT",
+      "code_hash": "7756ca68cc25a6add10171e461e89953",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "wlCL",
+      "code_hash": "40aea432bbffd2ec08878f780b9b9d9d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "kqZH",
+      "code_hash": "85accca97e82c6e719e941110a165f0a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "wAgl",
+      "code_hash": "21a1abb7b0ab323d4331589ff329987a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "rEll",
+      "code_hash": "32b9f5190b70d897e6bb17678fd2f289",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "dGlV",
+      "code_hash": "1ad311c255c696d6ce411e7fc4ae8740",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SdmI",
+      "code_hash": "c0f421f5daec1e85a437ee052eefd799",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lgWD",
+      "code_hash": "1d9ee8fa29085c2175feb3e8ffb11f24",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "yOPj",
+      "code_hash": "5eca7e34c31653e170bf0f33223b3f1b",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "fwwy",
+      "code_hash": "81c40dfeb6cdcfe03c502ab0937d1c4d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "LJZf",
+      "code_hash": "a7a02dc7c870020e368d094d624321a8",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "urSm",
+      "code_hash": "597b6e19a9d6d7b00c0a60718cc89877",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "jxvo",
+      "code_hash": "4eba323003bc5e55a809d8fab3b1e535",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "mWxS",
+      "code_hash": "add502d842b320c223490cf3c6cfd0b1",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "CcZR",
+      "code_hash": "dbfd0ecaec0465f50c392c8f1f63f865",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "YWSi",
+      "code_hash": "daa4b569d174eb652a6d1cf0bc232dcd",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "zlud",
+      "code_hash": "0b7b9a843f9e940b7bb37cb237cfb354",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "tZnO",
+      "code_hash": "8e752c24abf91a4c1598eec523eee78a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "xvXZ",
+      "code_hash": "a7592057143b06d5b1eda78114fb31c7",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "CLip",
+      "code_hash": "27a1d0f6c103554ec3ff61e35fa213ff",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "YECM",
+      "code_hash": "382ab71761cabf23fc29e06dc863bed2",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "cEAS",
+      "code_hash": "bc95bf007d854138e772acea417598c6",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iXej",
+      "code_hash": "25e2994058a7fdc8f44ca3c28303937b",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "EJmg",
+      "code_hash": "d5eca0c6ae3bfe36bad420faff974b4f",
+      "outputs": [],
+      "console": []
+    }
+  ]
+}
